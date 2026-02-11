@@ -1,0 +1,22 @@
+{
+  "python_version": "3.11",
+  "dependencies": [
+    "langchain_openai",
+    "langgraph",
+    "."
+  ],
+  "graphs": {
+    "chatbot": "./src/graph/chatbot.py:graph",
+    "react_agent": "./src/graph/react_agent.py:graph"
+  },
+  "env": ".env",
+  "store": {
+    "index": {
+      "dims": 1536,
+      "embed": "openai:text-embedding-3-small"
+    }
+  },
+  "auth": {
+    "path": "./src/deployment/auth.py:auth_handler"
+  }
+}
